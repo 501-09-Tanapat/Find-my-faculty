@@ -1,7 +1,7 @@
 const CACHE_NAME = "findmyfaculty-v1";
 const ASSETS_TO_CACHE = [
   "./",
-  "./index.html",
+  "./indexx.html",
   "./manifest.json"
 ];
 
